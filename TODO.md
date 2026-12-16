@@ -3,7 +3,7 @@
 - [x] Página inicial com identidade visual própria em branco, preto e bege #F8EFDE, apresentando a Duarte Barba Cabelo e Bigode e o Anderson Duarte.
   - Critério: a página deve apresentar a barbearia e o Anderson Duarte usando a paleta branco, preto e bege #F8EFDE.
 - [x] Logo enviado aplicado ao site sem o fundo externo de madeira.
-  - Critério: usar o logotipo fornecido no cabeçalho e agendamento, removendo somente o fundo externo de madeira; no rodapé, exibir apenas “Duarte” e “Barba, Cabelo & Bigode” em uma assinatura tipográfica inspirada no logo, sem placa ou selo comemorativo; manter o logo do cabeçalho menor.
+  - Critério: usar o logotipo fornecido no cabeçalho e agendamento, removendo somente o fundo externo de madeira; no rodapé, usar a versão horizontal branca fornecida para “Duarte — Barba, Cabelo & Bigode”, sem fundo preto; manter o logo do cabeçalho menor.
 - [x] Destaque para mais de 20 anos de aprendizado e mais de 1.000 atendimentos.
   - Critério: exibir que Anderson Duarte tem mais de 20 anos de aprendizado e mais de 1.000 atendimentos.
 - [x] Remoção da seção “O que fazemos” a pedido.
@@ -19,10 +19,10 @@
 - [x] Instagram da barbearia no rodapé.
   - Critério: exibir um ícone clicável no rodapé ligado a https://www.instagram.com/asduarte83oficial/.
 - [x] Imagens conceituais e placeholders claramente distintos de fotos reais.
-  - Critério: identificar as imagens conceituais como estudos visuais e manter placeholders para fotos de cortes e do ambiente; não apresentar ilustrações ou placeholders como fotos reais do Anderson ou da barbearia.
+  - Critério: identificar as imagens conceituais como estudos visuais; usar as fotos do ambiente e da área de convivência fornecidas pelo usuário e manter placeholders apenas para cortes e detalhes; não apresentar ilustrações ou placeholders como fotos reais do Anderson ou da barbearia.
   - Inspiração visual: https://donmanera.com.br/.
 - [x] Galeria de fotos com placeholders para cortes e ambiente da barbearia.
-  - Critério: exibir espaços identificados para foto de corte, detalhe do corte e ambiente da barbearia, preparados para substituição posterior por fotos reais.
+  - Critério: exibir as fotos fornecidas do ambiente da barbearia e da área com mesa de bilhar e bar rústico; manter placeholders para fotos de corte e detalhe, preparados para substituição posterior por imagens reais.
 - [x] Endereço da barbearia clicável para abrir no Google Maps.
   - Critério: exibir R. Ramiro Barcelos, 2121 - Planalto, Vacaria - RS, 95210-052 como link para https://maps.app.goo.gl/b4kUWWuM8m6aTZyD6 e incluir os dados fornecidos na marcação estruturada da barbearia.
 - [x] SEO técnico, local e social fortalecido no conteúdo e nos metadados.
