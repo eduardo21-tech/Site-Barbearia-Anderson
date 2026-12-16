@@ -3,7 +3,7 @@
 - [x] Página inicial com identidade visual própria em branco, preto e bege #F8EFDE, apresentando a Duarte Barba Cabelo e Bigode e o Anderson Duarte.
   - Critério: a página deve apresentar a barbearia e o Anderson Duarte usando a paleta branco, preto e bege #F8EFDE.
 - [x] Logo enviado aplicado ao site sem o fundo externo de madeira.
-  - Critério: usar o logotipo fornecido no cabeçalho, agendamento e rodapé, remover somente o fundo externo de madeira e manter letras, placa e selo comemorativo sobre transparência real.
+  - Critério: usar o logotipo fornecido no cabeçalho, agendamento e rodapé, remover somente o fundo externo de madeira e manter letras, placa e selo comemorativo sobre transparência real; manter a versão do cabeçalho menor e o fundo do logo no rodapé na cor marfim usada no site.
 - [x] Destaque para mais de 20 anos de aprendizado e mais de 1.000 atendimentos.
   - Critério: exibir que Anderson Duarte tem mais de 20 anos de aprendizado e mais de 1.000 atendimentos.
 - [x] Remoção da seção “O que fazemos” a pedido.
