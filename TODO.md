@@ -35,3 +35,25 @@
   - Critério: manter o rodapé no fluxo normal no final do conteúdo e evitar que o botão flutuante do WhatsApp cubra o rodapé; validar rolagem, menu e ausência de overflow horizontal em viewports de 360 px e 390 px.
 - [x] Sincronização do código com o repositório GitHub autorizado, sem publicar o site.
   - Critério: manter a branch main de https://github.com/eduardo21-tech/Site-Barbearia-Anderson sincronizada quando houver pedido autorizado de commit e push; não publicar o site apenas por sincronizar o código.
+
+
+## Solicitação atual — galeria e referências de marca
+
+- [x] Preservar referências de marca em `references/brand/`, sem vinculá-las automaticamente ao site.
+  - Registrar que o recorte do cabeçalho é uma referência visual, não um logotipo isolado.
+- [ ] Acrescentar as novas fotos reais do ambiente à galeria.
+  - Bloqueio atual: o usuário esclareceu que se refere a `public/images/`; a pasta existe, mas no workspace consultado contém apenas `barbearia.webp`, `barbearia-bilhar.webp` e `duarte-footer-logo.webp`. As duas fotos de ambiente já estão na galeria; nenhuma foto adicional está disponível aqui. Aguardando a sincronização dos uploads adicionais ou que sejam anexados à conversa.
+
+
+## Validação final — SEO e desempenho (16/12/2026)
+
+- [x] Conferência visual e de resposta da página otimizada na prévia desktop e em viewport móvel temporário (~382 px internos): uma única H1, conteúdo renderizado, sem overflow horizontal; galeria e rodapé permanecem utilizáveis ao rolar.
+- [x] Imagens responsivas verificadas: variantes WebP servidas por `srcset` foram carregadas conforme o viewport; imagens lazy-loaded da galeria e logos carregaram após rolagem.
+- [x] Mantida a decisão de não declarar canonical, `og:url` ou sitemap absoluto antes de existir domínio público real.
+- Nenhuma publicação, commit ou push foi feito. A inclusão de novas fotos reais permanece pendente conforme o bloqueio registrado acima.
+
+
+## Ajustes tipográficos — 16/12/2026
+
+- [x] Ampliar moderadamente textos auxiliares, navegação, parágrafos e legendas em desktop e celular; validar na prévia em 1280 px e em viewport móvel (~382 px internos), sem overflow horizontal.
+- [ ] Aplicar a fonte Kleader aos títulos grandes. Pendente: receber a variação desejada e os arquivos webfont licenciados (`.woff2`/`.woff`) para uso no site; ainda não há fonte Kleader no workspace.
