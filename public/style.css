@@ -13,15 +13,15 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { scroll-behavior: smooth; scroll-padding-top: 145px; }
 body { margin: 0; background: var(--paper-light); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
 ::selection { color: var(--paper); background: var(--ink); }
 
-.site-header { height: 86px; padding: 0 clamp(22px, 5.5vw, 88px); display: flex; align-items: center; justify-content: space-between; gap: 32px; background: rgba(255,250,241,.82); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-.brand { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0; }
-.brand-mark { display: block; width: 42px; height: 42px; }
+.site-header { height: 140px; padding: 0 clamp(22px, 5.5vw, 88px); display: flex; align-items: center; justify-content: space-between; gap: 32px; background: rgba(255,250,241,.82); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.brand { display: inline-flex; align-items: center; gap: 0; flex-shrink: 0; }
+.brand-mark { display: block; width: 215px; height: auto; max-height: 130px; object-fit: contain; }
 .brand-name { display: flex; flex-direction: column; font-size: 16px; font-weight: 700; letter-spacing: .08em; line-height: 1.15; }
 .brand-name span { margin-top: 5px; font-size: 8px; font-weight: 600; letter-spacing: .19em; }
 .primary-nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 46px); font-size: 11px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
@@ -114,8 +114,8 @@ h1, h2, h3, p { margin-top: 0; }
 .gallery-card figcaption strong { font-family: var(--serif); font-size: 13px; font-weight: 500; text-align: right; }
 
 .booking { min-height: 530px; padding: 100px 24px 82px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--paper); text-align: center; }
-.booking-mark { width: 51px; height: 51px; margin-bottom: 29px; }
-.booking-mark img { width: 100%; height: 100%; }
+.booking-mark { width: min(230px, 72vw); aspect-ratio: 1.65; height: auto; margin-bottom: 29px; }
+.booking-mark img { width: 100%; height: 100%; display: block; object-fit: contain; }
 .booking .eyebrow { margin-bottom: 22px; color: #71695e; }
 .booking h2 { font-size: clamp(55px, 6vw, 82px); line-height: .99; }
 .booking h2 em { color: #817666; }
@@ -131,8 +131,9 @@ h1, h2, h3, p { margin-top: 0; }
 .booking-location a span { margin-left: 5px; font-size: 14px; white-space: nowrap; }
 .booking-placeholder { margin: 20px 0 0; color: #898174; font-size: 9px; letter-spacing: .025em; }
 
-.site-footer { min-height: 110px; padding: 22px clamp(22px, 5.5vw, 88px); display: grid; grid-template-columns: 1fr 1fr auto; align-items: center; gap: 14px 26px; background: var(--ink); color: var(--paper-light); }
-.footer-brand .brand-mark { width: 38px; height: 38px; }
+.site-footer { min-height: 150px; padding: 22px clamp(22px, 5.5vw, 88px); display: grid; grid-template-columns: 1fr 1fr auto; align-items: center; gap: 14px 26px; background: var(--ink); color: var(--paper-light); }
+.footer-brand { width: 190px; padding: 4px; border-radius: 3px; background: var(--paper); }
+.footer-brand .brand-mark { width: 100%; max-height: none; }
 .footer-brand .brand-name { font-size: 13px; }
 .footer-brand .brand-name span { font-size: 7px; }
 .footer-instagram { justify-self: center; display: inline-flex; align-items: center; gap: 9px; color: rgba(255,253,249,.76); font-size: 10px; transition: color .2s ease; }
@@ -152,7 +153,9 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-copy { padding-left: max(8.2vw, calc((100vw - 1400px) / 2)); }
 }
 @media (max-width: 900px) {
-  .site-header { height: 76px; }
+  html { scroll-padding-top: 125px; }
+  .site-header { height: 120px; }
+  .brand-mark { width: 185px; max-height: 112px; }
   .primary-nav { gap: 18px; font-size: 9px; }
   .nav-cta { padding: 11px 12px; }
   .hero { min-height: 570px; grid-template-columns: 1fr .86fr; }
@@ -163,17 +166,14 @@ h1, h2, h3, p { margin-top: 0; }
   .about-copy { padding-right: 8vw; padding-left: 7vw; }
 }
 @media (max-width: 680px) {
-  html { scroll-padding-top: 70px; }
-  .site-header { height: 72px; padding: 0 20px; }
-  .brand { gap: 9px; }
-  .brand-mark { width: 37px; height: 37px; }
-  .brand-name { font-size: 14px; }
-  .brand-name span { font-size: 7px; }
+  html { scroll-padding-top: 118px; }
+  .site-header { height: 104px; padding: 0 18px; }
+  .brand-mark { width: 150px; max-height: 94px; }
   .menu-toggle { width: 42px; height: 42px; padding: 11px 8px; display: flex; flex-direction: column; justify-content: center; gap: 6px; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
   .menu-toggle span { width: 24px; height: 1px; display: block; background: currentColor; transition: transform .2s ease; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
   .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
-  .primary-nav { position: absolute; top: 71px; right: 0; left: 0; padding: 13px 21px 22px; display: none; flex-direction: column; align-items: stretch; gap: 0; background: var(--paper-light); border-bottom: 1px solid var(--line); box-shadow: 0 12px 18px rgba(17,17,15,.08); font-size: 10px; }
+  .primary-nav { position: absolute; top: 103px; right: 0; left: 0; padding: 13px 21px 22px; display: none; flex-direction: column; align-items: stretch; gap: 0; background: var(--paper-light); border-bottom: 1px solid var(--line); box-shadow: 0 12px 18px rgba(17,17,15,.08); font-size: 10px; }
   .primary-nav.is-open { display: flex; }
   .primary-nav > a:not(.nav-cta) { padding: 14px 0; border-bottom: 1px solid var(--line); }
   .nav-cta { margin-top: 15px; text-align: center; }
@@ -214,6 +214,7 @@ h1, h2, h3, p { margin-top: 0; }
   .booking { min-height: 470px; padding: 75px 24px 69px; }
   .booking h2 { font-size: clamp(58px, 15vw, 77px); }
   .site-footer { padding: 26px 22px 18px; grid-template-columns: 1fr auto; }
+  .footer-brand { width: 155px; }
   .footer-instagram { grid-row: 2; grid-column: 1 / -1; justify-self: start; }
   .back-top { grid-column: 2; grid-row: 1; }
   .whatsapp-float { width: 56px; height: 56px; right: 18px; bottom: 18px; }
