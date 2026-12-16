@@ -220,6 +220,49 @@ h1, h2, h3, p { margin-top: 0; }
   .whatsapp-float { width: 56px; height: 56px; right: 18px; bottom: 18px; }
   .whatsapp-float svg { width: 27px; height: 27px; }
 }
+
+/* Ajuste de legibilidade: ampliar um pouco textos auxiliares e rótulos. */
+@media (min-width: 681px) {
+  .brand-name span, .hero-visual figcaption, .hero-vertical-label, .art-caption,
+  .gallery-placeholder-index, .gallery-placeholder-badge,
+  .gallery-placeholder-copy > span:not(.gallery-placeholder-icon),
+  .gallery-card figcaption span, .booking-location-label, .booking-placeholder,
+  .site-footer > small { font-size: 10px; }
+  .primary-nav { font-size: 12px; }
+  .eyebrow { font-size: 11px; }
+  .hero-description { font-size: 15px; }
+  .button { font-size: 11px; }
+  .text-link, .footer-instagram, .back-top { font-size: 12px; }
+  .hero-note { font-size: 11px; }
+  .proof-stat > span, .differential-item > span:first-child { font-size: 10px; }
+  .about-body, .gallery-intro > p:last-child, .booking-copy { font-size: 14px; }
+  .differential-item p { font-size: 13px; }
+  .gallery-card figcaption strong { font-size: 14px; }
+  .booking-contact { font-size: 12px; }
+  .booking-location a { font-size: 13px; }
+}
+
+@media (max-width: 680px) {
+  .primary-nav { font-size: 12px; }
+  .eyebrow { font-size: 10px; }
+  .hero-description { font-size: 14px; }
+  .text-link { font-size: 12px; }
+  .hero-note { font-size: 11px; }
+  .hero-visual figcaption { font-size: 9px; }
+  .proof-stat > span { font-size: 9px; }
+  .about-body, .gallery-intro > p:last-child, .booking-copy { font-size: 14px; }
+  .differential-item > span:first-child { font-size: 10px; }
+  .differential-item p { font-size: 12px; }
+  .gallery-placeholder-index, .gallery-placeholder-badge,
+  .gallery-card figcaption span, .booking-placeholder { font-size: 10px; }
+  .gallery-placeholder-copy > span:not(.gallery-placeholder-icon) { font-size: 10px; }
+  .gallery-card figcaption strong { font-size: 14px; }
+  .booking-contact, .booking-location a { font-size: 12px; }
+  .booking-location-label { font-size: 10px; }
+  .footer-instagram, .back-top { font-size: 12px; }
+  .site-footer > small { font-size: 10px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
