@@ -142,8 +142,6 @@ em { font-style: normal; }
 .gallery-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 .booking { min-height: 530px; padding: 100px 24px 82px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--paper); text-align: center; }
-.booking-mark { width: min(230px, 72vw); aspect-ratio: 1.65; height: auto; margin-bottom: 29px; }
-.booking-mark img { width: 100%; height: 100%; display: block; object-fit: contain; }
 .booking .eyebrow { margin-bottom: 22px; color: #71695e; }
 .booking h2 { font-size: clamp(55px, 6vw, 82px); line-height: .99; }
 .booking h2 em { color: #817666; }
