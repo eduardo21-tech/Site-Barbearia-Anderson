@@ -15,7 +15,7 @@
 
 @font-face {
   font-family: 'Bronco';
-  src: url('/fonts/Bronco-accented.ttf') format('truetype');
+  src: url('./fonts/Bronco-accented.ttf') format('truetype');
   font-style: normal;
   font-weight: 400;
   font-display: swap;
