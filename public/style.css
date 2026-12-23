@@ -65,7 +65,7 @@ em { font-style: normal; }
 .hero-note { margin-top: 57px; display: flex; align-items: center; gap: 10px; color: rgba(255, 253, 249, .48); font-size: 10px; letter-spacing: .05em; }
 .note-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--paper); }
 .hero-visual { min-height: 635px; margin: 0; position: relative; overflow: hidden; background: #24231f; }
-.hero-visual::after { position: absolute; inset: 0; content: ''; background: linear-gradient(90deg, rgba(17,17,15,.38), transparent 34%), linear-gradient(0deg, rgba(17,17,15,.6), transparent 28%); pointer-events: none; }
+.hero-visual::after { position: absolute; inset: 0; content: ''; background: linear-gradient(90deg, rgba(17,17,15,.96) 0%, rgba(17,17,15,.72) 8%, rgba(17,17,15,.32) 26%, transparent 48%), linear-gradient(0deg, rgba(17,17,15,.6), transparent 28%); pointer-events: none; }
 .hero-visual img { width: 100%; height: 100%; display: block; position: absolute; inset: 0; object-fit: cover; object-position: center; opacity: .89; }
 .hero-visual figcaption { position: absolute; right: 29px; bottom: 27px; left: 29px; z-index: 2; display: flex; justify-content: space-between; color: rgba(255,253,249,.74); font-size: 8px; letter-spacing: .17em; text-transform: uppercase; }
 .visual-index { position: absolute; right: 26px; top: 25px; z-index: 2; color: rgba(255,253,249,.64); font-family: var(--serif); font-size: 20px; font-style: normal; }
@@ -213,6 +213,7 @@ em { font-style: normal; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 19px; }
   .hero-note { margin-top: 34px; }
   .hero-visual { min-height: 360px; height: 75vw; max-height: 465px; }
+  .hero-visual::after { background: linear-gradient(180deg, rgba(17,17,15,.92) 0%, rgba(17,17,15,.58) 13%, transparent 43%), linear-gradient(0deg, rgba(17,17,15,.6), transparent 28%); }
   .hero-vertical-label { display: none; }
   .hero-visual figcaption { right: 19px; bottom: 19px; left: 19px; font-size: 7px; }
   .proof-strip { min-height: 0; padding: 30px 25px 32px; grid-template-columns: 1fr 1fr; gap: 25px 16px; }
