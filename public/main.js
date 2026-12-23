@@ -75,7 +75,7 @@ if (galleryCarousel) {
       toggleButton.querySelector('span').textContent = isPaused ? '▶' : 'Ⅱ';
 
       if (!manuallyPaused && !isHovered && !hasFocus && isVisible && !document.hidden) {
-        timer = window.setInterval(() => showSlide(activeIndex + 1, false, false), 5000);
+        timer = window.setInterval(() => showSlide(activeIndex + 1, false, false), 4000);
       }
     };
 
